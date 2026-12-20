@@ -1,8 +1,3 @@
-"""Demo EDI X12 850 purchase order parser.
-
-This is a learning simulator. It does not connect to IBM Sterling B2B Integrator.
-Uses synthetic sample data only.
-"""
 from pathlib import Path
 import json
 import xml.etree.ElementTree as ET
